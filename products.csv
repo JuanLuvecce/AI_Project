@@ -1,0 +1,22 @@
+
+producto,precio,valoracion,popularidad,categoria
+Lenovo IdeaPad,550000,4.5,88,Notebook
+HP Pavilion,580000,4.3,82,Notebook
+Asus VivoBook,599000,4.6,90,Notebook
+Acer Aspire,520000,4.2,78,Notebook
+Dell Inspiron,620000,4.4,85,Notebook
+Samsung Galaxy,329000,4.6,93,Smartphone
+iPhone,799000,4.8,96,Smartphone
+Motorola G,219000,4.3,86,Smartphone
+Xiaomi Redmi,249000,4.5,90,Smartphone
+Samsung A15,189000,4.4,84,Smartphone
+Sony Bluetooth,79990,4.7,91,Audifonos
+JBL Tune,49990,4.4,89,Audifonos
+Xiaomi Buds,39990,4.2,83,Audifonos
+Philips Audio,35990,4.1,79,Audifonos
+Samsung Buds,89990,4.6,92,Audifonos
+Samsung Monitor,129990,4.5,85,Monitor
+LG Monitor,139990,4.4,81,Monitor
+AOC Monitor,119990,4.3,80,Monitor
+Dell Monitor,159990,4.6,89,Monitor
+Asus Monitor,149990,4.5,87,Monitor
